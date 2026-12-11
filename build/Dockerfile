@@ -1,5 +1,5 @@
-# Home Assistant 2026.12.1, the official container image (Alpine), pinned by digest.
-FROM --platform=linux/amd64 ghcr.io/home-assistant/home-assistant:2026.12.1@sha256:fabc5f84d03dec802ed41cf744f6b66440d5b02a93ab5760d30e6b18d0abd630
+# Home Assistant 2026.12.2, the official container image (Alpine), pinned by digest.
+FROM --platform=linux/amd64 ghcr.io/home-assistant/home-assistant:2026.12.2@sha256:03c0f60f78b6957be16883a996aca11ba3b8bb9cdde4110e6f926a85cdcb2c6d
 
 RUN apk add --no-cache nginx openssl
 
